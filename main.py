@@ -75,10 +75,3 @@ if __name__ == "__main__":
 
 
 
-ravicore
-git remote add origin https://github.com/ravicore/student-utility-toolkit.git
-git push -u origin main
-
-
-git config --global user.name "Ravi Kumar"
-git config --global user.email "raviofficial8298@gmail.com"
